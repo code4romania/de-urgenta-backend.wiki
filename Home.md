@@ -6,10 +6,10 @@ Read more about:
 * Addresses
 * Safe Points
 * The map and routes
-* The emergency backpack
-* First Aid Certifications
+* [The emergency backpack](https://github.com/code4romania/de-urgenta-backend/wiki/Emergency-backpack)
+* [First Aid Certifications](https://github.com/code4romania/de-urgenta-backend/wiki/First-Aid-Certification-tracking)
 * Sharing emergency backpacks
-* User groups
+* [User profile](https://github.com/code4romania/de-urgenta-backend/wiki/User-profile) and [groups](https://github.com/code4romania/de-urgenta-backend/wiki/Groups)
 
 User flows:
 * Account creation
