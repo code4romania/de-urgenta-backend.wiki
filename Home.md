@@ -7,7 +7,7 @@ De Urgență [was prototyped](https://civiclabs.ro/ro/solutions/stay-together) i
 [Feature overview](https://github.com/code4romania/de-urgenta-backend/wiki/Feature-overview)
 
 Read more about:
-* Addresses
+* [Addresses](https://github.com/code4romania/de-urgenta-backend/wiki/Addresses)
 * Safe Points
 * The map and routes
 * [The emergency backpack](https://github.com/code4romania/de-urgenta-backend/wiki/Emergency-backpack)
