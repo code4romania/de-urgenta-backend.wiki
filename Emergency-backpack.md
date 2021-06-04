@@ -5,7 +5,6 @@
   * First aid stuff
   * Documents
   * Survival items
-* An emergency backpack can have up to 5 custom categories
 * Each category has one or more items with a custom name. Each item can be set to expire and can have an expiry date. 
 * Each category can have up to 30 items in it.
 * A category can have items added to it or deleted from it only by the admin and the group members that the admin shared the backpack with.
